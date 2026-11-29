@@ -3,7 +3,7 @@
 {% if page.header.image contains "://" %}
   {% capture img_path %}{{ page.header.image }}{% endcapture %}
 {% else %}
-  {% capture img_path %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}{% endcapture %}
+  {% capture img_path %}{{ page.header.image | prepend: "/images/" | prepend: base_path }}?v={{ site.time | date: '%s' }}{% endcapture %}
 {% endif %}
 
 {% if page.header.cta_url contains "://" %}
