@@ -374,3 +374,88 @@
 }
 
 .research-pubs-title { margin-top: 1em; }
+
+/* ==========================================================================
+   Custom: banner pages on phones/tablets (below $large)
+   Profile photo centered and overlapping the banner, name and bio centered,
+   links shown directly instead of behind the "Follow" button.
+   ========================================================================== */
+
+@media screen and (max-width: #{$large - 1px}) {
+  .page__hero ~ #main {
+    margin-top: 0;
+
+    .sidebar {
+      float: none;
+      width: 100%;
+      margin: 0 0 1.5em;
+      padding-bottom: 1.2em;
+      text-align: center;
+      border-bottom: 1px solid var(--global-border-color);
+    }
+
+    .author__avatar {
+      display: block;
+      width: auto;
+
+      img {
+        display: block;
+        width: 140px;
+        max-width: 140px;
+        height: 140px;
+        margin: -80px auto 0;
+        object-fit: cover;
+        border-radius: 0;
+        padding: 0;
+        border: 5px solid var(--global-bg-color);
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+        position: relative;
+        z-index: 2;
+      }
+    }
+
+    .author__content {
+      display: block;
+      padding: 0;
+      margin-top: 0.7em;
+      line-height: 1.4;
+    }
+
+    .author__name { margin: 0 0 0.2em; font-size: 1.2em; }
+    .author__bio { margin: 0 0 0.6em; font-size: 0.85em; }
+
+    .author__urls-wrapper {
+      display: block;
+
+      button { display: none; }
+    }
+
+    .author__urls {
+      display: flex !important;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.2em 1.1em;
+      position: static;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+      z-index: auto;
+      font-size: 0.85em;
+
+      &:before, &:after { display: none; }
+
+      li { margin: 0; }
+      a { margin: 0; }
+    }
+
+    .page,
+    .archive {
+      width: 100%;
+      float: none;
+      padding: 0;
+      margin: 0;
+    }
+  }
+}
