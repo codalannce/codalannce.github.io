@@ -286,7 +286,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
+        image: header-projects.jpg   # banner for project pages
       share: true
       comment: true
   # _talks

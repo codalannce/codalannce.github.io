@@ -3,6 +3,8 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+header:
+  image: header-cv.jpg
 cv_updated: "11/29/2026"   # shown above the PDF - update when you upload a new files/cv.pdf
 redirect_from:
   - /resume
