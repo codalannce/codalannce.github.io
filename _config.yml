@@ -8,12 +8,12 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "sunrise" # "default", "air", "sunrise", "mint", "dirt", "contrast"
+site_theme               : "air" # "default", "air", "sunrise", "mint", "dirt", "contrast"
 title                    : "Ahmet Sait İşbilir"
 title_separator          : "-"
 name                     : &name "Ahmet Sait İşbilir"
 description              : &description "Electrical engineering student at Bilkent University"
-url                      : https://codalannce.github.io
+url                      : https://ahmetisbilir.com
 baseurl                  : ""
 repository               : "codalannce/codalannce.github.io"
 
