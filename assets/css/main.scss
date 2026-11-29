@@ -38,27 +38,76 @@
 ;
 
 /* ==========================================================================
-   Custom: pages with a wide banner (header.image)
-   The template's sidebar is position:fixed on desktop, which made it sit on
-   top of the banner and become unreadable. On banner pages the sidebar now
-   scrolls with the page below the banner, and the profile photo overlaps
-   the banner's bottom edge.
+   Custom: banner layout (pages with header.image)
+   Owlstown-style: fixed-height wide banner, square profile photo with a
+   white frame overlapping the banner's bottom edge, and a centered
+   two-column layout (profile on the left, content on the right).
    ========================================================================== */
 
-.page__hero ~ #main .sidebar {
-  @media screen and (min-width: $sidebar-screen-min-width) {
-    position: relative;
-    padding-top: 0;
-    bottom: auto;
-    overflow-y: visible;
+.page__hero {
+  margin-bottom: 0;
+}
+
+.page__hero-image {
+  display: block;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+
+  @include breakpoint($large) {
+    height: 320px;
   }
 }
 
-.page__hero ~ #main .author__avatar img {
-  border: 4px solid var(--global-bg-color);
+.page__hero ~ #main {
   @include breakpoint($large) {
-    margin-top: -90px;
-    position: relative;
-    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin-top: 0;
+
+    &::after { display: none; }
+
+    .sidebar {
+      position: relative;
+      float: none;
+      flex: 0 0 230px;
+      width: 230px;
+      margin: 0 40px 0 0;
+      padding-top: 0;
+      bottom: auto;
+      height: auto;
+      overflow: visible;
+    }
+
+    .page,
+    .archive {
+      float: none;
+      flex: 1 1 auto;
+      width: auto;
+      min-width: 0;
+      margin: 0;
+      padding: 2.5em 0 0 0;
+    }
+
+    .author__avatar img {
+      display: block;
+      width: 220px;
+      max-width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 0;
+      padding: 0;
+      border: 6px solid var(--global-bg-color);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+      margin-top: -110px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .author__name {
+      margin-top: 0.8em;
+      font-size: 1.3em;
+    }
   }
 }
