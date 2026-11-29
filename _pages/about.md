@@ -7,10 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-I am an undergraduate student in Electrical and Electronics Engineering at Bilkent University in Ankara, Türkiye.
+I am an undergraduate student in Electrical and Electronics Engineering at Bilkent University and Co-Founder of Albowa in Ankara, Türkiye.
 
-I enjoy building hardware that works in the real world, from embedded systems on STM32 microcontrollers to control and sensing projects. I am currently involved in undergraduate research at Bilkent, and I am interested in pursuing graduate study in electrical engineering.
-
-My academic interests include quantum engineering and neural networks. In high school, my team won first place in the TEKNOFEST Rocket Competition.
+I enjoy building hardware and software systems that works in the real world, from embedded systems on microcontrollers to control and sensing projects. I am currently involved in undergraduate research at Bilkent, and I am interested in pursuing graduate study in electrical engineering. My academic interests include quantum engineering and neural networks.
 
 You can find my projects on the [Projects](/projects/) page and my [CV](/cv/) here. Feel free to reach out by email.
