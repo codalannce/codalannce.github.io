@@ -1,0 +1,30 @@
+# News items — newest first. Shown on the News page (/news/).
+#
+# To add an item, copy a block to the TOP of this list and edit it:
+#   - date: "Month YYYY"         (or just "YYYY")
+#     title: "Short headline"
+#     text: "One or two sentences."
+#     links:                     (optional — delete if not needed)
+#       - label: "Link text"
+#         url: "https://..."
+
+- date: "September 2026"
+  title: "Joined Prof. Süleyman S. Kozat's research group"
+  text: "Started working as an undergraduate researcher on large language models (LLMs) at Bilkent University."
+
+- date: "June 2025"
+  title: "Started research at UNAM"
+  text: "Joined the National Nanotechnology Research Center (UNAM) at Bilkent University as an undergraduate researcher, working on temperature control for laboratory experiments."
+
+- date: "2025"
+  title: "Best Project Award in Digital Logic Design"
+  text: "Received the Best Project Award in the Digital Logic Design course at Bilkent University."
+
+- date: "September 2024"
+  title: "1st place at the TEKNOFEST 2024 Rocket Competition"
+  text: "Delifisek Rocket Team won first place at the TEKNOFEST 2024 Rocket Competition. I worked on the team's avionics software."
+  links:
+    - label: "Official results (TEKNOFEST)"
+      url: "https://www.teknofest.org/tr/duyurular/roket-yarismasi-final-siralamalari-aciklandi/"
+    - label: "School announcement"
+      url: "https://www.instagram.com/p/DAvpbWStsNw/"

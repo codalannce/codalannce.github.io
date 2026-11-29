@@ -1,0 +1,27 @@
+---
+layout: archive
+permalink: /news/
+title: "News"
+author_profile: true
+redirect_from:
+  - /year-archive/
+---
+
+{% comment %} News items live in _data/news.yml (newest first). {% endcomment %}
+
+<ul class="news-list">
+{% for item in site.data.news %}
+  <li class="news-item">
+    <div class="news-item__date">{{ item.date }}</div>
+    <div class="news-item__body">
+      <h3 class="news-item__title">{{ item.title }}</h3>
+      {% if item.text %}<p class="news-item__text">{{ item.text }}</p>{% endif %}
+      {% if item.links %}
+      <p class="news-item__links">
+        {% for l in item.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} ↗</a>{% endfor %}
+      </p>
+      {% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ul>
