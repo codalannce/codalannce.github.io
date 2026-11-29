@@ -324,3 +324,53 @@
     color: var(--global-text-color-light);
   }
 }
+
+/* ==========================================================================
+   Custom: Research page (_pages/publications.html)
+   ========================================================================== */
+
+.research-item {
+  padding: 0.4em 0 1.6em;
+  margin-bottom: 1.6em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &:last-child { border-bottom: 0; }
+
+  p { font-size: 0.95em; margin: 0.4em 0; }
+}
+
+.research-item__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.2em 1em;
+}
+
+.research-item__title {
+  margin: 0;
+  font-size: 1.15em;
+  border: 0;
+  padding: 0;
+}
+
+.research-item__date,
+.research-item__where {
+  font-size: 0.8em !important;
+  color: var(--global-text-color-light);
+}
+
+.research-item__photo {
+  margin: 1em 0 0;
+  max-width: 420px;
+
+  img { display: block; width: 100%; border-radius: 6px; }
+
+  figcaption {
+    margin-top: 0.4em;
+    font-size: 0.8em;
+    color: var(--global-text-color-light);
+  }
+}
+
+.research-pubs-title { margin-top: 1em; }

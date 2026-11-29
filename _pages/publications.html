@@ -1,16 +1,46 @@
 ---
 layout: archive
 title: "Research"
-permalink: /publications/
+permalink: /research/
+redirect_from:
+  - /publications/
 author_profile: true
 ---
 
+{% include base_path %}
+
+<div class="research-list">
+
+  <section class="research-item">
+    <div class="research-item__head">
+      <h2 class="research-item__title">Large Language Models</h2>
+      <span class="research-item__date">September 2026 - Present</span>
+    </div>
+    <p class="research-item__where">Prof. Süleyman Serdar Kozat's group, Bilkent University · Undergraduate Researcher</p>
+    <p>Conducting research on large language models (LLMs).</p>
+  </section>
+
+  <section class="research-item">
+    <div class="research-item__head">
+      <h2 class="research-item__title">Temperature Control for Lab Experiments</h2>
+      <span class="research-item__date">June 2025 - Present</span>
+    </div>
+    <p class="research-item__where"><a href="https://scmlab.org/people.html" target="_blank" rel="noopener">2D &amp; Strongly Correlated Materials Lab</a> (PI: Dr. T. Serkan Kasırga), Bilkent UNAM · Undergraduate Researcher</p>
+    <p>Developing a PID temperature controller for the lab's temperature-dependent experiments, from the sensing and control firmware to a soldered hardware build. Trained in UNAM cleanroom procedures and equipment.</p>
+    <p><a href="{{ base_path }}/portfolio/pid-heater-controller/">See the project page →</a></p>
+    <figure class="research-item__photo">
+      <img src="{{ base_path }}/images/projects/unam-cleanroom.jpg" alt="Working in the UNAM cleanroom" loading="lazy">
+      <figcaption>In the UNAM cleanroom.</figcaption>
+    </figure>
+  </section>
+
+</div>
+
+{% if site.publications.size > 0 %}
+<h2 class="research-pubs-title">Publications</h2>
 {% if site.author.googlescholar %}
   <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
-
-{% include base_path %}
-
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
@@ -31,6 +61,4 @@ author_profile: true
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
-
-
-
+{% endif %}

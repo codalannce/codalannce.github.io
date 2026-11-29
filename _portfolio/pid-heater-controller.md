@@ -6,7 +6,7 @@ summary: "Developed a PID controller for temperature-dependent experiments."
 teaser: "pid-teaser.jpg"
 ---
 
-**Where:** UNAM (National Nanotechnology Research Center), Bilkent University  
+**Lab:** [2D & Strongly Correlated Materials Lab](https://scmlab.org/people.html) (PI: Dr. T. Serkan Kasırga), Bilkent UNAM  
 **Tools:** Arduino Nano, C, MAX31865 RTD-to-digital converters, OLED display, rotary encoder
 
 ## Overview
