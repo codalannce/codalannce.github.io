@@ -6,7 +6,7 @@ summary: "Developed a PID controller for temperature-dependent experiments."
 teaser: "pid-teaser.jpg"
 ---
 
-**Where:** UNAM – National Nanotechnology Research Center, Bilkent University  
+**Where:** UNAM (National Nanotechnology Research Center), Bilkent University  
 **Tools:** Arduino Nano, C, MAX31865 RTD-to-digital converters, OLED display, rotary encoder
 
 ## Overview

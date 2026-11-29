@@ -242,7 +242,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
       read_time: true
       comments: true
       share: true
@@ -255,7 +255,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
   # _teaching
   - scope:
       path: ""
@@ -264,7 +264,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
       share: true
       comments: true
   # _publications
@@ -275,7 +275,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
       share: true
       comments: true
   # _portfolio
@@ -286,7 +286,7 @@ defaults:
       layout: single
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
       share: true
       comment: true
   # _talks
@@ -297,7 +297,7 @@ defaults:
       layout: talk
       author_profile: true
       header:
-        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
+        image: header.jpg   # wide banner on every page - replace images/header.jpg with your own photo
       share: true
 
 

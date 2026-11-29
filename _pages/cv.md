@@ -3,7 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
-cv_updated: "11/29/2026"   # shown above the PDF — update when you upload a new files/cv.pdf
+cv_updated: "11/29/2026"   # shown above the PDF - update when you upload a new files/cv.pdf
 redirect_from:
   - /resume
 ---
@@ -52,7 +52,7 @@ Education
 Research Experience
 ======
 <!-- Add your current research positions here, e.g.:
-* Fall 2026 – present: Undergraduate Researcher
+* Fall 2026 - present: Undergraduate Researcher
   * Lab / Professor name, Bilkent University
   * Short description of what you work on -->
 

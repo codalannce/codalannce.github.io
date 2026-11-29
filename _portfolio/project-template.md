@@ -1,6 +1,6 @@
 ---
 # ==========================================================================
-# PROJECT TEMPLATE — this file is NOT shown on the site (published: false).
+# PROJECT TEMPLATE - this file is NOT shown on the site (published: false).
 #
 # To add a project:
 #   1. Copy this file in the same _portfolio/ folder and give it a short name,
@@ -18,8 +18,8 @@ summary: "One sentence: what you built and why it matters."   # shown on the car
 teaser: "your-cover.jpg"                                       # card image, in images/projects/
 ---
 
-**Role:** e.g. Sole developer / Team of 4 — hardware & firmware lead  
-**Duration:** e.g. Sep 2026 – Nov 2026  
+**Role:** e.g. Sole developer / Team of 4 - hardware & firmware lead  
+**Duration:** e.g. Sep 2026 - Nov 2026  
 **Tools:** e.g. STM32F103, C, Keil uVision, KiCad, Python
 
 ## Overview
@@ -37,7 +37,7 @@ What worked, with numbers if you have them (e.g. "held temperature within ±0.5 
 ![Short description of the photo](/images/projects/your-image.jpg)
 
 ## What I learned
-One or two sentences — optional, but professors like seeing this.
+One or two sentences - optional, but professors like seeing this.
 
 ## Links
 - [Code on GitHub](https://github.com/codalannce/REPO)

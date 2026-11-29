@@ -1,10 +1,10 @@
-# News items (published news / press coverage) — newest first. Shown on the News page (/news/).
+# News items (published news / press coverage) - newest first. Shown on the News page (/news/).
 #
 # To add an item, copy a block to the TOP of this list and edit it:
 #   - date: "Month YYYY"         (or just "YYYY")
 #     title: "Short headline"
 #     text: "One or two sentences."
-#     links:                     (optional — delete if not needed)
+#     links:                     (optional - delete if not needed)
 #       - label: "Link text"
 #         url: "https://..."
 

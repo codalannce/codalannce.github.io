@@ -9,7 +9,7 @@ redirect_from:
 
 I am an undergraduate student in Electrical and Electronics Engineering at Bilkent University in Ankara, Türkiye.
 
-I enjoy building hardware that works in the real world — from embedded systems on STM32 microcontrollers to control and sensing projects. I am currently involved in undergraduate research at Bilkent, and I am interested in pursuing graduate study in electrical engineering.
+I enjoy building hardware that works in the real world, from embedded systems on STM32 microcontrollers to control and sensing projects. I am currently involved in undergraduate research at Bilkent, and I am interested in pursuing graduate study in electrical engineering.
 
 My academic interests include quantum engineering and neural networks. In high school, my team won first place in the TEKNOFEST Rocket Competition.
 

@@ -1,4 +1,4 @@
-# Ahmet S. Isbilir — Personal Website
+# Ahmet S. Isbilir - Personal Website
 
 Source for my personal academic website: **[ahmetisbilir.com](https://ahmetisbilir.com)**
 
@@ -18,4 +18,4 @@ I am an Electrical and Electronics Engineering student at Bilkent University. Th
 
 ## Credits
 
-Built with [Jekyll](https://jekyllrb.com) using the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template (based on [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes)), released under the MIT License — see [LICENSE](LICENSE).
+Built with [Jekyll](https://jekyllrb.com) using the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template (based on [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes)), released under the MIT License. See [LICENSE](LICENSE).
