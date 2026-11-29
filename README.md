@@ -1,4 +1,4 @@
-# Ahmet Sait İşbilir — Personal Website
+# Ahmet S. Isbilir — Personal Website
 
 Source for my personal academic website: **[ahmetisbilir.com](https://ahmetisbilir.com)**
 
