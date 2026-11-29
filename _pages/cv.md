@@ -16,7 +16,7 @@ redirect_from:
 {% endcomment %}
 {% assign cv_pdf = site.static_files | where: "path", "/files/cv.pdf" | first %}
 {% if cv_pdf %}
-{% capture cv_url %}{{ base_path }}/files/cv.pdf{% endcapture %}
+{% capture cv_url %}{{ base_path }}/files/cv.pdf?v={{ site.time | date: '%s' }}{% endcapture %}
 
 <style>
   .cv-updated { margin: 0 0 1em; opacity: .8; }
