@@ -12,6 +12,11 @@ teaser: "arm-teaser.jpg"
 **Code:** [github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA](https://github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA)  
 **Demo video:** [youtu.be/fdpMsIATvdk](https://youtu.be/fdpMsIATvdk)
 
+<figure class="project-hero">
+  <img src="/images/projects/arm-glove-setup.jpg" alt="Sensor glove and robotic arm" loading="lazy">
+  <figcaption>The sensor glove (Arduino Nano, MPU6050 and HC-05 on a mini breadboard, powered by a power bank) and the servo-driven robotic arm.</figcaption>
+</figure>
+
 ## Overview
 A glove with an IMU sensor measures the orientation of the hand, and a robotic arm copies its movements in real time. The hand's angles are sent wirelessly to a Basys 3 FPGA, which decodes them and drives the arm's servo motors. The arm reproduces three motions: turning left and right, moving forward and backward, and opening and closing its gripper.
 
@@ -40,12 +45,3 @@ A glove with an IMU sensor measures the orientation of the hand, and a robotic a
 
 ## Results
 The system worked as intended: every hand gesture was reproduced by the arm, including rotating left and right, moving forward and backward, and gradually closing the gripper as the hand rotates.
-
-## Photos
-
-<div class="project-gallery">
-  <figure>
-    <img src="/images/projects/arm-glove-setup.jpg" alt="Sensor glove and robotic arm" loading="lazy">
-    <figcaption>The sensor glove (Arduino Nano, MPU6050 and HC-05 on a mini breadboard, powered by a power bank) and the servo-driven robotic arm.</figcaption>
-  </figure>
-</div>
