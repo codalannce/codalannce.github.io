@@ -19,7 +19,7 @@ author_profile: true
 <div class="project-grid">
 {% for p in projects %}
   <a class="project-card" href="{{ base_path }}{{ p.url }}">
-    {% if p.teaser %}<img class="project-card__img" src="{{ base_path }}/images/projects/{{ p.teaser }}" alt="{{ p.title }}" loading="lazy">{% endif %}
+    {% if p.teaser %}<img class="project-card__img" src="{{ base_path }}/images/projects/{{ p.teaser }}?v={{ site.time | date: '%s' }}" alt="{{ p.title }}" loading="lazy">{% endif %}
     <div class="project-card__body">
       <h2 class="project-card__title">{{ p.title }}</h2>
       {% if p.summary %}<p class="project-card__summary">{{ p.summary }}</p>{% endif %}
