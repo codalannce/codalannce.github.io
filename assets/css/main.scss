@@ -256,3 +256,33 @@
     color: var(--global-text-color-light);
   }
 }
+
+/* Signal-flow chips on project pages: <div class="project-flow"><span>…</span>…</div> */
+.project-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4em 0;
+  margin: 0.5em 0 1.2em;
+  font-size: 0.8em;
+
+  span {
+    padding: 0.35em 0.7em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
+    background: rgba(127, 127, 127, 0.08);
+    white-space: nowrap;
+  }
+
+  span:not(:last-child)::after {
+    content: "→";
+    position: relative;
+    left: 1.05em;
+    margin-right: 0.4em;
+    opacity: 0.6;
+  }
+
+  span:not(:last-child) {
+    margin-right: 1.6em;
+  }
+}
