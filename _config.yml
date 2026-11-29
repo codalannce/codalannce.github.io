@@ -241,6 +241,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
       read_time: true
       comments: true
       share: true
@@ -252,6 +254,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
   # _teaching
   - scope:
       path: ""
@@ -259,6 +263,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
       share: true
       comments: true
   # _publications
@@ -268,6 +274,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
       share: true
       comments: true
   # _portfolio
@@ -277,6 +285,8 @@ defaults:
     values:
       layout: single
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
       share: true
       comment: true
   # _talks
@@ -286,6 +296,8 @@ defaults:
     values:
       layout: talk
       author_profile: true
+      header:
+        image: header.jpg   # wide banner on every page — replace images/header.jpg with your own photo
       share: true
 
 
