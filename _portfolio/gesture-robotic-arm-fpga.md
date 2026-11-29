@@ -9,13 +9,8 @@ teaser: "arm-teaser.jpg"
 **Best Project Award** — EE-102 Term Project, Bilkent University (2025)
 
 **Tools:** Basys 3 FPGA, VHDL, Arduino Nano, MPU6050 IMU, HC-05 Bluetooth modules, servo motors  
-**Code:** [github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA](https://github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA)
-
-## Demo
-
-<div class="video-embed">
-  <iframe src="https://www.youtube-nocookie.com/embed/fdpMsIATvdk" title="Hand gesture-based robotic arm demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
-</div>
+**Code:** [github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA](https://github.com/codalannce/Hand-Gesture-Robotic-Arm-Controller-via-FPGA)  
+**Demo video:** [youtu.be/fdpMsIATvdk](https://youtu.be/fdpMsIATvdk)
 
 ## Overview
 A glove with an IMU sensor measures the orientation of the hand, and a robotic arm copies its movements in real time. The hand's angles are sent wirelessly to a Basys 3 FPGA, which decodes them and drives the arm's servo motors. The arm reproduces three motions: turning left and right, moving forward and backward, and opening and closing its gripper.
