@@ -10,8 +10,20 @@ author_profile: true
 
 {% include base_path %}
 
+{% comment %}
+  Project cards. Each project is a file in _portfolio/ with front matter:
+    title, date (for ordering), summary (one sentence), teaser (image in images/projects/)
+{% endcomment %}
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
+{% assign projects = site.portfolio | sort: "date" | reverse %}
+<div class="project-grid">
+{% for p in projects %}
+  <a class="project-card" href="{{ base_path }}{{ p.url }}">
+    {% if p.teaser %}<img class="project-card__img" src="{{ base_path }}/images/projects/{{ p.teaser }}" alt="{{ p.title }}" loading="lazy">{% endif %}
+    <div class="project-card__body">
+      <h2 class="project-card__title">{{ p.title }}</h2>
+      {% if p.summary %}<p class="project-card__summary">{{ p.summary }}</p>{% endif %}
+    </div>
+  </a>
 {% endfor %}
-
+</div>

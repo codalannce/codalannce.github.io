@@ -6,15 +6,16 @@
 #   1. Copy this file in the same _portfolio/ folder and give it a short name,
 #      e.g. pid-heat-controller.md (lowercase, hyphens, no spaces).
 #   2. Change published to true.
-#   3. Put the cover image in images/projects/ (e.g. pid-cover.jpg, ~1200px wide)
-#      and update the image path in the excerpt below.
+#   3. Put a cover image (landscape, ~900px wide) in images/projects/ and set
+#      teaser to its file name. Other photos go in the same folder.
 #   4. Fill in the sections and delete the ones you don't need.
 # ==========================================================================
 published: false
 title: "Project Title"
 collection: portfolio
 date: 2026-11-01   # used for ordering on the Projects page
-excerpt: "One sentence: what you built and why it matters.<br/><img src='/images/projects/your-image.jpg' width='500'>"
+summary: "One sentence: what you built and why it matters."   # shown on the card
+teaser: "your-cover.jpg"                                       # card image, in images/projects/
 ---
 
 **Role:** e.g. Sole developer / Team of 4 — hardware & firmware lead  
