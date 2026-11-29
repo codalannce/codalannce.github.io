@@ -36,3 +36,29 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* ==========================================================================
+   Custom: pages with a wide banner (header.image)
+   The template's sidebar is position:fixed on desktop, which made it sit on
+   top of the banner and become unreadable. On banner pages the sidebar now
+   scrolls with the page below the banner, and the profile photo overlaps
+   the banner's bottom edge.
+   ========================================================================== */
+
+.page__hero ~ #main .sidebar {
+  @media screen and (min-width: $sidebar-screen-min-width) {
+    position: relative;
+    padding-top: 0;
+    bottom: auto;
+    overflow-y: visible;
+  }
+}
+
+.page__hero ~ #main .author__avatar img {
+  border: 4px solid var(--global-bg-color);
+  @include breakpoint($large) {
+    margin-top: -90px;
+    position: relative;
+    z-index: 2;
+  }
+}
