@@ -22,16 +22,6 @@ A glove with an IMU sensor measures the orientation of the hand, and a robotic a
 
 ## How it works
 
-<div class="project-flow">
-  <span>Glove: MPU6050 + Arduino Nano</span>
-  <span>HC-05 Bluetooth, 9600 baud</span>
-  <span>UART receiver FSM</span>
-  <span>Packet FSM + checksum</span>
-  <span>Angle mapping (0-180°)</span>
-  <span>PWM servo drivers</span>
-  <span>Robotic arm</span>
-</div>
-
 - The Arduino reads pitch, roll and yaw from the MPU6050 and sends them as a packet: a start byte (`0xA5`), the three angles as 8-bit values, and an XOR checksum.
 - On the FPGA, a **UART receiver state machine** samples the serial line at 9600 baud and assembles each byte.
 - A second **packet state machine** waits for the start byte, stores the three angles, and accepts them only if the checksum matches, so noisy packets are dropped.
