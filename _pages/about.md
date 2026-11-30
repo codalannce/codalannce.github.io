@@ -2,6 +2,7 @@
 permalink: /
 title: "About me"
 author_profile: true
+og_image: og-image.png   # image shown when the site link is shared (LinkedIn etc.)
 redirect_from:
   - /about/
   - /about.html
