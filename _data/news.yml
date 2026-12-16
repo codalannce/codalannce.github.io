@@ -8,6 +8,13 @@
 #       - label: "Link text"
 #         url: "https://..."
 
+- date: "December 2026"
+  title: "Grand Prize at METU Growth Circuit with Albowa"
+  text: "Albowa won the Grand Prize (1st place) at METU Growth Circuit, organized by METU Technopolis (ODTÜ Teknokent). We presented a sensor sphere that travels inside water pipes to locate leaks. I am a co-founder of Albowa and work on its electronics."
+  links:
+    - label: "Announcement on LinkedIn"
+      url: "https://www.linkedin.com/posts/we-took-first-place-at-metu-growth-circuit-share-7539037407883661312-Neqz/"
+
 - date: "September 2024"
   title: "1st place at the TEKNOFEST 2024 Rocket Competition"
   text: "Delifisek Rocket Team won first place at the TEKNOFEST 2024 Rocket Competition. I worked on the team's avionics software."
